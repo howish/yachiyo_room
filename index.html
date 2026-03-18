@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ヤチヨのお部屋</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="assets.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-title">
+                》ヤチヨ《のお部屋
+            </div>
+            <div class="menu-title">-MENU-</div>
+            <ul class="nav-links">
+                <li><a href="#/" data-nav="top"><span class="bullet">◆</span> トップ</a></li>
+                <li><a href="#/profile" data-nav="profile"><span class="bullet">◆</span> ぷろふぃ〜る</a> <span class="small-text">・100の質問</span></li>
+                <li><a href="#/gallery" data-nav="gallery"><span class="bullet">◆</span> ぎゃらり〜 <span class="new-tag">New</span></a></li>
+                <li class="spacer"></li>
+                <li><a href="#/bbs" data-nav="bbs"><span class="bullet">◆</span> おえかきBBS/BBS</a></li>
+                <li class="spacer"></li>
+                <li><a href="#/etcha" data-nav="etcha"><span class="bullet">◆</span> 絵茶</a> <span class="small-text">※利用規約 ←必読</span></li>
+                <li class="spacer"></li>
+                <li><a href="#/game" data-nav="game"><span class="bullet">◆</span> ゲーム置き場 工事中</a></li>
+                <li class="spacer"></li>
+                <li><a href="#/links" data-nav="links"><span class="bullet">◆</span> リンク集 <span class="new-tag">New</span></a></li>
+            </ul>
+            <div class="sidebar-policy">
+                当サイトはリンクフリー。<br>
+                相互さま大歓迎☆<br>
+                バナーは保存してお使いくださいね。<br>
+                ※直リン厳禁※
+            </div>
+            <div class="sidebar-banner">
+                <img src="link_logo.png" alt="》ヤチヨ《のお部屋">
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- TOP PAGE -->
+            <section data-page="top" class="page-section">
+                <header class="main-header">
+                    <div class="site-title">
+                        <span class="slug-icon"></span>
+                        <h1>☽ ヤチヨ ☾ の お部屋</h1>
+                        <span class="slug-icon"></span>
+                    </div>
+                    <div class="subtitle">
+                        ★★★ようこそ！当サイトは管理人》ヤチヨ《が運営する、二次創作を中心としたイラスト交流サイトです★★★
+                    </div>
+                    <div class="divider-bar">
+                        <span style="color:#00ffcc">★</span> <span style="color:#66ff66">★</span> <span style="color:#ffff66">★</span>
+                        無断転載・無断複製禁止
+                        <span style="color:#00ffcc">★</span> <span style="color:#66ff66">★</span> <span style="color:#ffff66">★</span>
+                    </div>
+                </header>
+
+                <section class="hit-counter-section">
+                    あなたは <div class="digital-counter" id="hit-counter-display"></div> 番目のお客様です！<br>
+                    <span class="small-text">キリ番報告は<a href="#/bbs">拍手</a>もしくは<a href="#/bbs">BBS</a>まで</span>
+                </section>
+
+                <section class="top-content">
+                    <div class="illustration-box">
+                        <img src="main_illust_jp.jpg" alt="》ヤチヨ《のお部屋">
+                    </div>
+                    <div class="updates-box">
+                        <ul>
+                            <li><span class="date">2003年10月13日</span> ぎゃらり〜に1枚追加しました！</li>
+                            <li><span class="date">2003年10月12日</span> リンク集に新しいリンクを追加しました！</li>
+                            <li><span class="date">2003年10月11日</span> web拍手の絵を変更しました！</li>
+                            <li><span class="date">2003年10月10日</span> とっぷのデザインをリニューアルしました！</li>
+                            <li>・・・</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <div class="web-clap-section">
+                    <button class="web-clap-btn" id="web-clap-btn">Web拍手</button><span id="clap-count"></span><br>
+                    <span class="small-text">↑応援メッセージなどお待ちしております★</span><br>
+                    <strong>★合同絵茶の開催スケジュールは<a href="#/etcha">こちら</a>★</strong>
+                </div>
+
+                <div class="monthly-illustration">
+                    今月のイラスト 作者様：ほげほげ様
+                </div>
+
+                <section class="notices">
+                    <h3>◆お知らせ◆</h3>
+                    <p>
+                        肌寒い季節になってきましたが、神々のみんなは元気にお過ごしですか？<br>
+                        (ヤチヨはヒキコモリなのでお外の気温がわかりません＞＜；)<br>
+                        近々サイトリニューアルを予定しております！<br>
+                        時期は未定ですが、近づいたらまたお知らせしますね。<br>
+                        相互リンク随時募集中☆ ご連絡はBBSまで♪
+                    </p>
+                </section>
+
+                <table class="pages-table">
+                    <thead>
+                        <tr>
+                            <th class="col-page">ページ</th>
+                            <th class="col-desc">説明</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="col-page"><a href="#/">トップ</a></td>
+                            <td class="col-desc">ここだよー♪</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#/profile">ぷろふぃ〜る</a></td>
+                            <td>これを見れば管理人》ヤチヨ《の全部がわかる！？要チェキ☆</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#/gallery">ぎゃらり〜</a></td>
+                            <td>神々のみんな(ここにきてくれるみんなだよ♪)からもらった素敵すぎるイラスト展示中！ぜひぜひみてね</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#/bbs">おえかきBBS/BBS</a></td>
+                            <td>ご意見ご要望は掲示板まで♪おえかき掲示板ではみんなの天才最高イラスト募集中！いつもありがとう〜＞＜</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#/etcha">絵茶</a></td>
+                            <td>お絵かきチャットだよ。仲良く集まるために、<a href="#/etcha">利用規約</a>を読んでね☆</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#/game">ゲーム置き場</a></td>
+                            <td>》ヤチヨ《が作ったゲームや、面白かったゲームをご紹介〜♪ 現在工事中……。</td>
+                        </tr>
+                        <tr>
+                            <td><a href="#/links">リンク集</a></td>
+                            <td>
+                                当サイトはリンクフリー。相互さま大歓迎☆<br>
+                                バナーは保存してお使いくださいね。<br>
+                                ※直リン厳禁※<br>
+                                <div class="table-banner">
+                                    <img src="link_logo.png" alt="》ヤチヨ《のお部屋">
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <section class="webrings">
+                    <h3>◆参加同盟一覧◆</h3>
+                    <div class="rings-list">
+                        <div class="ring-item">
+                            <div class="ring-banner omelet"></div>
+                            <a href="#">★オムライス大好き同盟★</a>
+                        </div>
+                        <div class="ring-item">
+                            <div class="ring-banner mendako"></div>
+                            <a href="#">★めんだこ同盟★</a>
+                        </div>
+                        <div class="ring-item">
+                            <div class="ring-banner moon"></div>
+                            <a href="#">★月に帰りたくなる時も★<br>あるよ同盟</a>
+                        </div>
+                    </div>
+                </section>
+            </section>
+            <!-- /TOP PAGE -->
+
+            <!-- PROFILE PAGE -->
+            <section data-page="profile" class="page-section" style="display:none">
+                <div class="page-header">
+                    <div class="slug-icon-large"></div>
+                    <h2>ぷろふぃ〜る ＆ 100の質問</h2>
+                    <p class="page-header-sub">管理人》ヤチヨ《について知りたい方はこちら☆</p>
+                </div>
+
+                <table class="profile-table">
+                    <tr>
+                        <th>ハンドル名</th>
+                        <td>》ヤチヨ《</td>
+                    </tr>
+                    <tr>
+                        <th>誕生日</th>
+                        <td>10月13日 ⭐ てんびん座</td>
+                    </tr>
+                    <tr>
+                        <th>血液型</th>
+                        <td>AB型（自分でも信じられない）</td>
+                    </tr>
+                    <tr>
+                        <th>好きな食べ物</th>
+                        <td>オムライス★ プリン★ ミルクティー</td>
+                    </tr>
+                    <tr>
+                        <th>嫌いな食べ物</th>
+                        <td>にんじん（がんばって克服中…）</td>
+                    </tr>
+                    <tr>
+                        <th>趣味</th>
+                        <td>お絵かき・ゲーム・インターネットさまよい・昼寝</td>
+                    </tr>
+                    <tr>
+                        <th>一言</th>
+                        <td>月を見ると帰りたくなる気持ちになります。でもここが家なんだよね＞＜</td>
+                    </tr>
+                </table>
+
+                <div class="profile-container">
+                    <h3>◆ 100の質問 ◆</h3>
+
+                    <div class="qa-item">
+                        <div class="qa-q">Q1. 好きな食べ物は？</div>
+                        <div class="qa-a">オムライスです！！！ソースはケチャップ派☆</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q2. 嫌いな食べ物は？</div>
+                        <div class="qa-a">にんじん……でも最近ちょっとだけ食べられるようになってきました</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q3. 好きな季節は？</div>
+                        <div class="qa-a">秋！！空が高くて月がきれいで最高です</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q4. 好きな色は？</div>
+                        <div class="qa-a">水色とミルクティー色（そんな色あるの？笑）</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q5. 趣味は？</div>
+                        <div class="qa-a">お絵かき・ゲーム・インターネットさまよい・昼寝の4本柱です</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q6. お絵かきはいつから？</div>
+                        <div class="qa-a">物心ついたときからずっと描いてます。デジタルは中学からかな</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q7. 使ってるソフトは？</div>
+                        <div class="qa-a">Photoshop Elements と ペインターです☆</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q8. 好きなゲームのジャンルは？</div>
+                        <div class="qa-a">RPGが一番好きです。ストーリー重視派！</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q9. 最近ハマってるゲームは？</div>
+                        <div class="qa-a">今は某神ゲーにどっぷりです…キャラが全員好きすぎて困る</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q10. 好きな音楽は？</div>
+                        <div class="qa-a">アニソン全般と、ちょっとしっとりした曲が好きです</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q11. 朝型？夜型？</div>
+                        <div class="qa-a">超夜型です。夜中の方が絵が描ける気がするんだよね</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q12. 一人っ子？</div>
+                        <div class="qa-a">妹がいます。仲良しです☆</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q13. ペットはいる？</div>
+                        <div class="qa-a">猫が2匹！片方は超甘えん坊でもう1匹はツンデレ</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q14. 好きな動物は？</div>
+                        <div class="qa-a">猫とめんだこ（深海生物全般好き）</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q15. 将来の夢は？</div>
+                        <div class="qa-a">イラストレーターかゲームのグラフィッカー！夢は大きく☆</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q16. 好きな言葉は？</div>
+                        <div class="qa-a">「継続は力なり」…自分に言い聞かせてます（笑）</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q17. サイトを作ったきっかけは？</div>
+                        <div class="qa-a">好きなキャラの絵を見てもらいたくて！あと絵茶友達を増やしたかった</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q18. このサイトのこだわりは？</div>
+                        <div class="qa-a">水色と黄色のカラーリング！レトロかわいい感じにしたかったんです</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q19. 交流はどんな感じ？</div>
+                        <div class="qa-a">BBSとかに書き込んでくれると超喜びます！コメント返し必ずしますよ♪</div>
+                    </div>
+                    <div class="qa-item">
+                        <div class="qa-q">Q20. 最後に一言！</div>
+                        <div class="qa-a">見に来てくれてありがとう！よかったらまた来てね☆　―》ヤチヨ《</div>
+                    </div>
+
+                    <div class="qa-item qa-pending">
+                        <div class="qa-q">Q21〜Q100</div>
+                        <div class="qa-a">準備中…ちょっと待ってね＞＜</div>
+                    </div>
+                </div>
+            </section>
+            <!-- /PROFILE PAGE -->
+
+            <!-- GALLERY PAGE -->
+            <section data-page="gallery" class="page-section" style="display:none">
+                <div class="page-header">
+                    <h2>ぎゃらり〜 <span class="new-tag">New!</span></h2>
+                    <p class="page-header-sub">神々からいただいた素敵なイラストたちです！大切に飾っています☆</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="gallery-thumb">
+                            <img src="main_illust_jp.jpg" alt="illustration">
+                        </div>
+                        <div class="gallery-new-tag">New!</div>
+                        <div class="gallery-title">無題</div>
+                        <div class="gallery-credit">by ほげほげ様</div>
+                        <div class="gallery-note">2003年10月にいただきました♪ありがとう！</div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-thumb gallery-placeholder" style="background:#ffe0f0;"></div>
+                        <div class="gallery-title">ヤチヨちゃん</div>
+                        <div class="gallery-credit">by ふわふわ様</div>
+                        <div class="gallery-note">可愛く描いてくれてありがとう＞＜</div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-thumb gallery-placeholder" style="background:#e0f0ff;"></div>
+                        <div class="gallery-title">秋のお月様</div>
+                        <div class="gallery-credit">by きらきら様</div>
+                        <div class="gallery-note">月の描写が素敵すぎます！</div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-thumb gallery-placeholder" style="background:#f0ffe0;"></div>
+                        <div class="gallery-title">おえかきBBSより</div>
+                        <div class="gallery-credit">by ぽわぽわ様</div>
+                        <div class="gallery-note">BBSに描いてくれた大作！</div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-thumb gallery-placeholder" style="background:#fff0e0;"></div>
+                        <div class="gallery-title">合同絵茶記念</div>
+                        <div class="gallery-credit">by みんな</div>
+                        <div class="gallery-note">10月絵茶会のまとめ絵です♪</div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-thumb gallery-placeholder" style="background:#f0e0ff;"></div>
+                        <div class="gallery-title">めんだこちゃん</div>
+                        <div class="gallery-credit">by もこもこ様</div>
+                        <div class="gallery-note">かわいすぎてずっと見てる</div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-thumb gallery-placeholder" style="background:#e0fff0;"></div>
+                        <div class="gallery-title">無題2</div>
+                        <div class="gallery-credit">by てくてく様</div>
+                        <div class="gallery-note">色使いが綺麗すぎる〜！</div>
+                    </div>
+                </div>
+            </section>
+            <!-- /GALLERY PAGE -->
+
+            <!-- BBS PAGE -->
+            <section data-page="bbs" class="page-section" style="display:none">
+                <div class="page-header">
+                    <h2>おえかきBBS / BBS</h2>
+                    <p class="page-header-sub">みんなの書き込みをお待ちしております♪</p>
+                </div>
+
+                <div class="bbs-rules">
+                    ◆ 掲示板利用規約 ◆<br>
+                    荒らし・スパム・無断転載は即削除＆アク禁です。<br>
+                    みんな仲良くね☆ 管理人》ヤチヨ《
+                </div>
+
+                <div style="text-align:center; margin-bottom:15px;">
+                    <button class="bbs-post-btn">★ 書き込む ★</button>
+                </div>
+
+                <table class="bbs-table">
+                    <thead>
+                        <tr>
+                            <th>No.</th>
+                            <th>タイトル</th>
+                            <th>名前</th>
+                            <th>日付</th>
+                            <th>返信</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>8</td>
+                            <td>キリ番踏みました！！</td>
+                            <td>ふわふわ</td>
+                            <td>03/10/13</td>
+                            <td>2</td>
+                        </tr>
+                        <tr class="bbs-row-alt">
+                            <td>7</td>
+                            <td>絵茶たのしかったです☆</td>
+                            <td>きらきら</td>
+                            <td>03/10/12</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>新しいイラスト見ました！</td>
+                            <td>ぽわぽわ</td>
+                            <td>03/10/11</td>
+                            <td>1</td>
+                        </tr>
+                        <tr class="bbs-row-alt">
+                            <td>5</td>
+                            <td>はじめまして！</td>
+                            <td>もこもこ</td>
+                            <td>03/10/10</td>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>相互リンクお願いします</td>
+                            <td>てくてく</td>
+                            <td>03/10/09</td>
+                            <td>2</td>
+                        </tr>
+                        <tr class="bbs-row-alt">
+                            <td>3</td>
+                            <td>サイトリニューアルおめでとう</td>
+                            <td>ほげほげ</td>
+                            <td>03/10/08</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>おえかき投稿しました！</td>
+                            <td>ぺたぺた</td>
+                            <td>03/10/07</td>
+                            <td>5</td>
+                        </tr>
+                        <tr class="bbs-row-alt">
+                            <td>1</td>
+                            <td>初書き込みです♪</td>
+                            <td>わくわく</td>
+                            <td>03/10/06</td>
+                            <td>3</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <!-- /BBS PAGE -->
+
+            <!-- ETCHA PAGE -->
+            <section data-page="etcha" class="page-section" style="display:none">
+                <div class="page-header">
+                    <h2>絵茶（お絵かきチャット）</h2>
+                    <p class="page-header-sub">みんなで一緒にお絵かきしよう！</p>
+                </div>
+
+                <div class="etcha-offline-notice">
+                    ● 現在 オフライン
+                </div>
+
+                <h3 style="text-align:center;">◆ 開催スケジュール ◆</h3>
+                <table class="etcha-schedule">
+                    <thead>
+                        <tr>
+                            <th>日時</th>
+                            <th>テーマ</th>
+                            <th>状況</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2003年10月12日 20:00〜</td>
+                            <td>秋のお月見</td>
+                            <td>✓ 終了</td>
+                        </tr>
+                        <tr>
+                            <td>2003年10月05日 21:00〜</td>
+                            <td>フリーテーマ</td>
+                            <td>✓ 終了</td>
+                        </tr>
+                        <tr>
+                            <td>2003年10月25日 20:00〜</td>
+                            <td>ハロウィン特集！</td>
+                            <td>予定</td>
+                        </tr>
+                        <tr>
+                            <td>2003年11月03日 20:00〜</td>
+                            <td>フリーテーマ</td>
+                            <td>予定</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="etcha-rules-box">
+                    <h3>◆ 絵茶利用規約 ◆</h3>
+                    <ol>
+                        <li>管理人》ヤチヨ《またはスタッフがいる時のみ開室します。無断開室は禁止。</li>
+                        <li>他の参加者の絵を無断で消したり上書きしないこと。</li>
+                        <li>R18・グロ・差別的な表現は禁止です。</li>
+                        <li>荒らし行為をした場合、即退室 ＆ 以降参加禁止となります。</li>
+                        <li>著作権侵害になる表現（他のイラストレーターの模写など）は禁止。</li>
+                        <li>初参加の方はBBSかweb拍手でご挨拶いただけると嬉しいです☆</li>
+                        <li>参加者同士は敬語でなくてOK！和気あいあいと楽しみましょう♪</li>
+                        <li>開催の告知はこのページとBBSで行います。急な中止もあるのでご了承ください。</li>
+                    </ol>
+                </div>
+
+                <div style="text-align:center; margin-top:20px; font-size:12px;">
+                    参加希望・感想は<a href="#/bbs">BBS</a>まで♪ 次回の開催をお楽しみに！
+                </div>
+            </section>
+            <!-- /ETCHA PAGE -->
+
+            <!-- GAME PAGE -->
+            <section data-page="game" class="page-section" style="display:none">
+                <div class="page-header">
+                    <h2>ゲーム置き場</h2>
+                    <p class="page-header-sub">》ヤチヨ《が作ったゲームのコーナー（工事中）</p>
+                </div>
+
+                <pre class="uc-ascii">╔══════════════════════════════╗
+║                              ║
+║   只今 ★ 工事中 ★           ║
+║                              ║
+╚══════════════════════════════╝</pre>
+
+                <div class="uc-hard-hat">🚧</div>
+
+                <h3 style="text-align:center;">◆ 制作予定ゲーム ◆</h3>
+                <table class="bbs-table" style="margin: 0 auto; width: 90%;">
+                    <thead>
+                        <tr>
+                            <th>タイトル</th>
+                            <th>ジャンル</th>
+                            <th>進捗</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>月夜のかくれんぼ</td>
+                            <td>ミニゲーム</td>
+                            <td>
+                                <div class="progress-bar"><div class="progress-fill" style="width:35%"></div></div>
+                                35%
+                            </td>
+                        </tr>
+                        <tr class="bbs-row-alt">
+                            <td>オムライスクエスト</td>
+                            <td>RPG</td>
+                            <td>
+                                <div class="progress-bar"><div class="progress-fill" style="width:10%"></div></div>
+                                10%
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>めんだこ大冒険</td>
+                            <td>アクション</td>
+                            <td>
+                                <div class="progress-bar"><div class="progress-fill" style="width:5%"></div></div>
+                                5%（構想中）
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p style="text-align:center; font-size:12px; margin-top:20px; color:#555;">
+                    完成したらBBSでお知らせします！気長に待っていてね☆
+                </p>
+            </section>
+            <!-- /GAME PAGE -->
+
+            <!-- LINKS PAGE -->
+            <section data-page="links" class="page-section" style="display:none">
+                <div class="page-header">
+                    <h2>リンク集 <span class="new-tag">New!</span></h2>
+                    <p class="page-header-sub">お世話になっているサイトや仲良しさんたちのご紹介☆</p>
+                </div>
+
+                <div class="links-own-banner">
+                    <p>当サイトのバナーはこちら↓　保存してお使いください（直リン厳禁！）</p>
+                    <img src="link_logo.png" alt="》ヤチヨ《のお部屋 バナー">
+                    <p style="font-size:11px; color:#555;">88×31px / PNG形式</p>
+                </div>
+
+                <div class="etcha-rules-box" style="margin-bottom:20px;">
+                    <h3>◆ リンクポリシー ◆</h3>
+                    <ul>
+                        <li>当サイトはリンクフリーです。報告不要ですがしてくれると嬉しいです☆</li>
+                        <li>相互リンク随時募集中！<a href="#/bbs">BBS</a>にてご連絡ください。</li>
+                        <li>バナーは必ず保存してからお使いください。直リンク厳禁！</li>
+                        <li>アダルト・違法コンテンツを含むサイトからのリンクはお断りします。</li>
+                    </ul>
+                </div>
+
+                <h3 style="text-align:center;">◆ おともだちサイト ◆</h3>
+                <div class="friend-links-grid">
+                    <div class="friend-link-item">
+                        <div class="ring-banner omelet"></div>
+                        <div class="friend-link-name">オムライス天国</div>
+                        <div class="friend-link-desc">ふわふわ様のイラストサイト。オムライス愛が炸裂！</div>
+                    </div>
+                    <div class="friend-link-item">
+                        <div class="ring-banner mendako"></div>
+                        <div class="friend-link-name">深海少女の部屋</div>
+                        <div class="friend-link-desc">きらきら様の二次創作サイト。深海生物キャラが可愛い☆</div>
+                    </div>
+                    <div class="friend-link-item">
+                        <div class="ring-banner moon"></div>
+                        <div class="friend-link-name">月光ギャラリー</div>
+                        <div class="friend-link-desc">もこもこ様の月と星をテーマにした美麗イラストサイト。</div>
+                    </div>
+                    <div class="friend-link-item">
+                        <div class="ring-banner ring-placeholder"></div>
+                        <div class="friend-link-name">（募集中）</div>
+                        <div class="friend-link-desc">相互リンク募集中☆ BBSにてご連絡ください！</div>
+                    </div>
+                </div>
+
+                <div class="links-request">
+                    <h3>◆ 相互リンク申請について ◆</h3>
+                    <p>
+                        相互リンク大歓迎です！<a href="#/bbs">BBS</a>にてサイト名・URL・バナー画像URLをお知らせください。<br>
+                        ※直リンク厳禁のためバナーは必ずお手持ちのサーバーに保存してください。<br>
+                        ※アダルト・公序良俗に反するコンテンツを含むサイトはお断りする場合があります。
+                    </p>
+                </div>
+            </section>
+            <!-- /LINKS PAGE -->
+
+        </main>
+    </div>
+</body>
+</html>
