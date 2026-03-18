@@ -1,2 +1,10 @@
+# Ignore images at root level (loose screenshots etc.)
 *.png
 *.jpg
+
+# But always track site assets
+!assets/images/*.png
+!assets/images/*.jpg
+
+# Claude Code local settings
+.claude/
