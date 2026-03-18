@@ -1,0 +1,55 @@
+@keyframes blink-notice {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0.2; }
+}
+
+.etcha-offline-notice {
+    display: block;
+    margin: 0 auto 20px;
+    max-width: 300px;
+    text-align: center;
+    background-color: #222;
+    color: #ff4444;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 8px 20px;
+    border: 2px solid #ff4444;
+    animation: blink-notice 1.4s step-start infinite;
+}
+
+.etcha-schedule {
+    border-collapse: collapse;
+    width: 600px;
+    margin: 0 auto 20px;
+    font-size: 12px;
+}
+
+.etcha-schedule th,
+.etcha-schedule td {
+    border: 1px solid #5abcc5;
+    padding: 5px 12px;
+}
+
+.etcha-schedule th {
+    background-color: #a4e5ed;
+}
+
+.etcha-schedule tr:nth-child(even) td {
+    background-color: #d8f5f8;
+}
+
+.etcha-rules-box {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #fff9ea;
+    border: 1px solid #d0b860;
+    padding: 10px 20px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.etcha-rules-box h3 {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 0;
+}

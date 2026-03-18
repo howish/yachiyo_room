@@ -1,3 +1,5 @@
+/* SVG template strings and injection logic */
+
 const miniSlugSVG = `
 <svg width="24" height="16" viewBox="0 0 24 16" xmlns="http://www.w3.org/2000/svg">
   <path d="M 19 8 Q 22 6 21 11 Z" fill="black" />
@@ -57,16 +59,6 @@ const moonBannerSVG = `
 </svg>
 `;
 
-const HASH_TO_PAGE = {
-    '#/':        'top',
-    '#/profile': 'profile',
-    '#/gallery': 'gallery',
-    '#/bbs':     'bbs',
-    '#/etcha':   'etcha',
-    '#/game':    'game',
-    '#/links':   'links',
-};
-
 function injectSVGs() {
     document.querySelectorAll('.slug-icon').forEach(el => {
         if (!el.querySelector('svg')) el.innerHTML = miniSlugSVG;
@@ -88,59 +80,3 @@ function injectSVGs() {
         if (!el.querySelector('svg')) el.innerHTML = moonBannerSVG;
     });
 }
-
-function router() {
-    const hash = window.location.hash || '#/';
-    const page = HASH_TO_PAGE[hash] || 'top';
-
-    document.querySelectorAll('.page-section').forEach(section => {
-        section.style.display = section.dataset.page === page ? '' : 'none';
-    });
-
-    document.querySelectorAll('[data-nav]').forEach(link => {
-        if (link.dataset.nav === page) {
-            link.classList.add('nav-active');
-        } else {
-            link.classList.remove('nav-active');
-        }
-    });
-
-    injectSVGs();
-    window.scrollTo(0, 0);
-}
-
-function initHitCounter() {
-    const count = parseInt(localStorage.getItem('yachiyo_hitcount') || '649') + 1;
-    localStorage.setItem('yachiyo_hitcount', count);
-    const el = document.getElementById('hit-counter-display');
-    if (el) el.textContent = String(count).padStart(6, '0');
-}
-
-function initWebClap() {
-    const btn = document.getElementById('web-clap-btn');
-    const countEl = document.getElementById('clap-count');
-    if (!btn) return;
-
-    const updateCount = () => {
-        const c = parseInt(localStorage.getItem('yachiyo_clapcount') || '0');
-        if (countEl) countEl.textContent = c > 0 ? ' (' + c + '回)' : '';
-    };
-    updateCount();
-
-    btn.addEventListener('click', () => {
-        const c = parseInt(localStorage.getItem('yachiyo_clapcount') || '0') + 1;
-        localStorage.setItem('yachiyo_clapcount', c);
-        updateCount();
-        const orig = btn.textContent;
-        btn.textContent = 'ありがとう！♡';
-        setTimeout(() => { btn.textContent = orig; }, 1500);
-    });
-}
-
-document.addEventListener('DOMContentLoaded', () => {
-    router();
-    initHitCounter();
-    initWebClap();
-});
-
-window.addEventListener('hashchange', router);

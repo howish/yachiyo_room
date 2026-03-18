@@ -1,0 +1,63 @@
+.profile-table {
+    margin: 0 auto 20px;
+    border-collapse: collapse;
+    width: 560px;
+    font-size: 13px;
+}
+
+.profile-table th,
+.profile-table td {
+    border: 1px solid #5abcc5;
+    padding: 5px 12px;
+}
+
+.profile-table th {
+    background-color: #a4e5ed;
+    width: 130px;
+    text-align: right;
+    font-weight: bold;
+}
+
+.profile-table td {
+    background-color: #eafcfd;
+}
+
+.profile-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.profile-container h3 {
+    text-align: center;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.qa-item {
+    border: 1px solid #b8e4e8;
+    border-radius: 3px;
+    margin-bottom: 6px;
+    overflow: hidden;
+    font-size: 13px;
+}
+
+.qa-q {
+    background-color: #c5edf0;
+    padding: 4px 10px;
+    font-weight: bold;
+    color: #004455;
+}
+
+.qa-a {
+    background-color: #f0fcfd;
+    padding: 4px 10px;
+    line-height: 1.6;
+}
+
+.qa-pending .qa-q,
+.qa-pending .qa-a {
+    background-color: #fff9ea;
+    color: #aaa;
+    font-style: italic;
+    text-align: center;
+}
